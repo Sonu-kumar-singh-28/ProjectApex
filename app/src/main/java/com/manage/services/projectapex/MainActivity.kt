@@ -11,6 +11,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import com.manage.services.projectapex.navigation.NavGraph
+import com.manage.services.projectapex.ui.screens.ProfileScreen
 import com.manage.services.projectapex.ui.theme.ProjectApexTheme
 
 class MainActivity : ComponentActivity() {
@@ -19,8 +21,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             ProjectApexTheme {
-
-
+                NavGraph()
             }
         }
     }
